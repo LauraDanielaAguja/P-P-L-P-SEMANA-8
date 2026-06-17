@@ -1,0 +1,5 @@
+1. Cuidar la privacidad de los usuarios evitando publicar sus nombres, correos o datos personales en espacios públicos.
+2. Obligar a que todos usen la verificación en dos pasos para que nadie pueda entrar a las cuentas solo adivinando la contraseña.
+3. Configurar la página con candado de seguridad (HTTPS) para que toda la información viaje encriptada y nadie la pueda interceptar.
+4. Revisar de vez en cuando los registros de inicio de sesión para detectar si alguien extraño intentó meterse al sistema.
+5. Darle acceso a la información delicada de la comunidad únicamente a las personas que de verdad lo necesitan para su rol.

@@ -1,0 +1,6 @@
+¿Qué hace cada comando?
+- El comando 'uname -a' sirve para ver los datos técnicos de la máquina con Linux, como la versión del sistema, el tipo de procesador y el nombre del equipo.
+- El comando 'whoami' te dice exactamente qué usuario está manejando la terminal en ese momento.
+
+¿Por qué importa esto al administrar un servidor?
+Es súper importante porque cuando manejas un servidor necesitas saber con precisión en qué versión estás trabajando. Si no conoces el sistema operativo exacto, podrías instalar programas incompatibles o descargar parches de seguridad que no le sirven a la máquina. Además, saber qué usuario eres con 'whoami' te ayuda a confirmar si tienes los permisos necesarios para hacer cambios importantes o si estás en una cuenta con limitaciones que pongan en riesgo la seguridad.

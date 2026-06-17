@@ -1,0 +1,3 @@
+1. Proteger contraseñas mediante el uso de gestores seguros.
+2. No compartir credenciales ni accesos con terceros de forma desprotegida.
+3. Mantener el software del sistema operativo y aplicaciones siempre actualizado.
